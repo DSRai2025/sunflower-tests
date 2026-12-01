@@ -1,4 +1,5 @@
 # Sunflower Tests - A Small Repository for Exploring Test Methods
+A minimal python library to explore different testing approaches. Used as part of our workshop on [Testing and Continuos Integration](https://thompson318.github.io/talks/testing-and-continuous-integration/index.html)
 
 ## Installation
 
