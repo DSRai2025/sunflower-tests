@@ -7,11 +7,16 @@ You can use the qr tag to link to this page.
 
 <img src="images/qr_code.png" width="200" height="200" alt="A QR tag linking to this repository."/>
 
-We recomend using [uv](https://docs.astral.sh/uv/) to install and run this software.
+We recommend using [uv](https://docs.astral.sh/uv/) to install and run this software.
 If you haven't already done so please follow these [instructions](https://docs.astral.sh/uv/getting-started/installation/) to install uv.
+Alternatively you can install without uv. This year we'll run using codespaces in which case you can ignore the uv and virtual environment bits.
+
+**First create a fork of this repository using Github's web interface.**
+
+Then from the terminal run ...
 
 ```
-git clone https://github.com/thompson318/sunflower-tests.git  # clone the repository
+git clone https://github.com/<yourfork>/sunflower-tests.git   # clone the repository
 cd sunflower-tests                                            # enter the directory
 uv venv                                                       # create a virtual environment               
 source .venv/bin/activate                                     # and activate it
@@ -48,9 +53,9 @@ Clone the fork to your machine, and start coding with your editor / IDE of choic
 You can create tests and code, test locally, then push to Github, where the tests should run using GitHub's CI machines.
 When ready you can create a pull request back to this repository for review and discussion.
 
-### Excercise 1. Build an end to end test.
+### Excercise 1. [Build an end to end test.](https://github.com/thompson318/sunflower-tests/issues/8)
 
-### Excercise 2. Create a test for the fibonacci function.
+### Excercise 2. [Create a test for the fibonacci function.](https://github.com/thompson318/sunflower-tests/issues/8)
 
 ### Excercise 3. Extend the test to higher (arbitrary) values of rank and use the test as you reimplement the fibonacci function to work on any rank value.
 
